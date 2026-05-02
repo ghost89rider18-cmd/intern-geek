@@ -1,0 +1,8 @@
+
+{
+  "name": "Intern Geek",
+  "description": "An AI-powered dashboard that analyzes your CV and uses Gemini Search Grounding to find the latest, most relevant internship and job opportunities daily.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

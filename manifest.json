@@ -1,0 +1,36 @@
+
+{
+  "manifest_version": 3,
+  "name": "Intern Geek: Daily Job Collector",
+  "version": "1.0.0",
+  "description": "Collect internships and work opportunities directly from job boards to your CV-matched dashboard.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "notifications",
+    "alarms",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Open Intern Geek"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.linkedin.com/jobs/*",
+        "*://*.indeed.com/*",
+        "*://*.glassdoor.com/*"
+      ],
+      "js": ["contentScript.js"]
+    }
+  ],
+  "host_permissions": [
+    "*://*.linkedin.com/*",
+    "*://*.indeed.com/*"
+  ]
+}
